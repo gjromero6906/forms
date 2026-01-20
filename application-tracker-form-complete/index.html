@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- The page's title -->
+    <h1>Job Application Tracker</h1>
+
+    <form method="post" action="https://formspree.io/f/xzddbarb">
+      <!-- The form's title -->
+      <h2>Track Your Job Application</h2>
+
+      <!-- Every label/input pair gets a div container -->
+      <div class="form-row">
+        <div class="form-field">
+          <label for="company-name">Company Name</label>
+          <input type="text" id="company-name" name="companyName" />
+        </div>
+
+        <div class="form-field">
+          <label for="position-title">Position Title</label>
+          <input type="text" id="position-title" name="positionTitle" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="application-date">Application Date</label>
+          <input type="date" id="application-date" name="applicationDate" />
+        </div>
+
+        <div class="form-field">
+          <label for="salary">Salary</label>
+          <input type="number" id="salary" name="salary" />
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="job-posting-url">Job Posting URL</label>
+        <input type="url" id="job-posting-url" name="jobPostingUrl" />
+      </div>
+
+      <div class="form-field">
+        <label for="notes">Notes</label>
+        <textarea id="notes" rows="5" cols="40" placeholder="Interview prep, follow-up reminders, etc." name="notes"></textarea>
+      </div>
+
+      <div class="checkbox-field">
+        <input type="checkbox" id="has-referral" name="hasReferral" />
+        <label for="has-referral">Do you have a referral?</label>
+      </div>
+
+      <div class="form-field">
+        <label for="job-source">How did you find this job?</label>
+        <select id="job-source" name="jobSource">
+          <option value="">-- Select an option --</option>
+          <option value="linkedin">LinkedIn</option>
+          <option value="indeed">Indeed</option>
+          <option value="company-site">Company Website</option>
+          <option value="referral">Referral</option>
+          <option value="recruiter">Recruiter</option>
+        </select>
+      </div>
+
+      <fieldset class="radio-group">
+        <legend>Application Status</legend>
+        <div class="radio-option">
+          <input type="radio" id="status-applied" name="status" value="applied" />
+          <label for="status-applied">Applied</label>
+        </div>
+        <div class="radio-option">
+          <input type="radio" id="status-interview" name="status" value="interview" />
+          <label for="status-interview">Interview Scheduled</label>
+        </div>
+        <div class="radio-option">
+          <input type="radio" id="status-offer" name="status" value="offer" />
+          <label for="status-offer">Offer Received</label>
+        </div>
+      </fieldset>
+
+      <button type="submit">Save Application</button>
+    </form>
+  </body>
+</html>
